@@ -223,7 +223,38 @@
     font-size:1.06rem;line-height:1.65;color:var(--ink-soft);
     margin:20px 0;padding:20px 24px;background:rgba(255,107,69,0.06);border-radius:2px;
   }
-  /* ============ BENCHMARK ============ */
+  /* ============ AVATAR / GOOGLE MAPS ============ */
+  .avatar{background:var(--paper-2);}
+  .gmaps-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;
+    background:var(--line-dark);border:1px solid var(--line-dark);margin-bottom:34px;
+  }
+  .gmap-stat{
+    background:#fff;padding:22px 20px;display:flex;align-items:center;gap:14px;
+  }
+  .gmap-stat.highlight{background:rgba(255,107,69,0.08);}
+  .gmap-ico{font-size:1.5rem;line-height:1;}
+  .gmap-num{font-family:'Fraunces',serif;font-weight:600;font-size:1.15rem;line-height:1.2;}
+  .gmap-lbl{font-size:0.76rem;color:var(--ink-soft);margin-top:2px;}
+  .avatar-note{
+    font-size:0.96rem;line-height:1.7;color:var(--ink-soft);max-width:70ch;margin-bottom:44px;
+    background:rgba(47,143,163,0.08);border-left:3px solid var(--teal);padding:16px 20px;border-radius:2px;
+  }
+  .avatar-flex{display:flex;gap:50px;flex-wrap:wrap;}
+  .avatar-text{flex:1 1 400px;}
+  .avatar-side{flex:1 1 320px;}
+  .avatar-text h3, .avatar-side h3{font-size:1.12rem;margin-bottom:14px;}
+  .avatar-text p{font-size:0.96rem;line-height:1.68;color:var(--ink-soft);margin-bottom:14px;max-width:58ch;}
+  .avatar-text em{color:var(--coral-deep);font-style:italic;}
+  .tag-cloud{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 10px;}
+  .tag{
+    font-size:0.82rem;padding:6px 14px;border-radius:100px;
+    background:#fff;border:1px solid var(--line-dark);color:var(--ink-soft);
+  }
+  .tag-note{font-size:0.8rem;color:var(--ink-soft);opacity:0.75;max-width:58ch;}
+  .avatar-list{list-style:none;display:flex;flex-direction:column;gap:14px;}
+  .avatar-list li{font-size:0.94rem;line-height:1.6;color:var(--ink-soft);padding:16px 18px;background:#fff;border:1px solid var(--line-dark);border-radius:2px;}
+  .avatar-list strong{color:var(--ink);}
   .bench{background:var(--paper-2);}
   .bench-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:26px;}
   .bench-card{
@@ -338,10 +369,55 @@
   <div class="scroll-cue"><span>Lo que vi</span><span class="line"></span></div>
 </section>
 
+<!-- ============ AVATAR + GOOGLE MAPS ============ -->
+<section class="avatar">
+  <div class="sec-head reveal">
+    <div class="eyebrow">🔍 Así te está viendo (y calificando) tu cliente</div>
+    <h2>Ya sé quién te elige. Esto es lo que dice de ti antes de que yo llegara.</h2>
+  </div>
+
+  <div class="gmaps-grid reveal d1">
+    <div class="gmap-stat"><span class="gmap-ico">⭐</span><div><div class="gmap-num">5.0</div><div class="gmap-lbl">27 opiniones</div></div></div>
+    <div class="gmap-stat"><span class="gmap-ico">💵</span><div><div class="gmap-num">$200–300</div><div class="gmap-lbl">por persona</div></div></div>
+    <div class="gmap-stat"><span class="gmap-ico">🕚</span><div><div class="gmap-num">11 p.m.</div><div class="gmap-lbl">hora de cierre</div></div></div>
+    <div class="gmap-stat"><span class="gmap-ico">📍</span><div><div class="gmap-num">Lomas de Zapopan</div><div class="gmap-lbl">Av. de la Mancha 798</div></div></div>
+    <div class="gmap-stat"><span class="gmap-ico">🛵</span><div><div class="gmap-num">3 modalidades</div><div class="gmap-lbl">local · para llevar · domicilio</div></div></div>
+    <div class="gmap-stat highlight"><span class="gmap-ico">🌐</span><div><div class="gmap-num">Sin sitio web</div><div class="gmap-lbl">oportunidad abierta</div></div></div>
+  </div>
+
+  <p class="avatar-note reveal d2">Actualizaste tu ficha de Google hace 3 semanas y subiste fotos hace 26 días 📸 — eso ya te pone por delante de la mayoría de negocios locales que ni siquiera reclaman su perfil. El problema no es que no estés presente, es que nadie está capitalizando esa presencia todavía.</p>
+
+  <div class="avatar-flex">
+    <div class="avatar-text reveal d3">
+      <h3>🦐 Quién es tu cliente, según sus propias palabras</h3>
+      <p>No es "alguien que busca mariscos" en general. Es alguien dispuesto a pagar entre $200 y $300 por persona, que sale a comer entre semana o fin de semana por la noche (cierras a las 11 p.m., no a las 6), y que ya asocia Punto Culichi con un sabor muy específico — no genérico.</p>
+      <p>Una reseña te describió directamente como <em>"los mejores camarones Cajun de GDL"</em>. Otra calificó la experiencia como sabor 100% sinaloense. Eso no es un elogio cualquiera — es tu ángulo de contenido ya validado por tus propios clientes, esperando a que lo uses.</p>
+      <div class="tag-cloud">
+        <span class="tag">🍤 camarones</span>
+        <span class="tag">😋 sabor</span>
+        <span class="tag">🍹 micheladas</span>
+        <span class="tag">🦀 mariscos</span>
+        <span class="tag">🌶️ aguachile</span>
+        <span class="tag">🌮 tacos</span>
+      </div>
+      <p class="tag-note">Palabras que tus propios clientes repiten en Google — tu contenido debería hablar exactamente en este idioma, no en el genérico de "los mejores mariscos de la ciudad".</p>
+    </div>
+    <div class="avatar-side reveal d4">
+      <h3>🎯 Segmentación y ángulos</h3>
+      <ul class="avatar-list">
+        <li><strong>Segmento:</strong> familias y grupos de amigos de Zapopan/Lomas, poder adquisitivo medio-alto, antojo nocturno de mariscos.</li>
+        <li><strong>Ángulo que ya funciona:</strong> el camarón estilo Cajun como firma de marca — no "mariscos" a secas.</li>
+        <li><strong>Ángulo sin explotar:</strong> tus reseñas mencionan directamente el trato de la dueña. Eso todavía no aparece en ningún video.</li>
+        <li><strong>Momento de compra:</strong> antojo nocturno entre semana — tu horario hasta las 11 p.m. es una ventaja que casi nadie está comunicando.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <!-- ============ DIAGNÓSTICO ============ -->
 <section class="diag">
   <div class="sec-head reveal">
-    <div class="eyebrow">Lo que vi cuando entré a tu perfil</div>
+    <div class="eyebrow">👀 Lo que vi cuando entré a tu perfil</div>
     <h2>No es falta de producto. Es falta de sistema.</h2>
   </div>
   <div class="diag-grid">
@@ -372,7 +448,7 @@
 <!-- ============ OPORTUNIDAD / REFRAME ============ -->
 <section class="opp on-dark">
   <div class="sec-head reveal">
-    <div class="eyebrow">La categoría en la que ya estás ganando, sin saberlo</div>
+    <div class="eyebrow">📈 La categoría en la que ya estás ganando, sin saberlo</div>
     <h2>Mariscos a domicilio es búsqueda de antojo. Y el antojo no espera.</h2>
   </div>
   <div class="opp-flex">
@@ -381,7 +457,7 @@
       <p>Lo interesante es que tu único contenido con tracción real no fue una promoción ni un reel de humor prestado: fue un testimonio genuino de clientes recurrentes. Eso es la señal más clara que existe — la gente sí confía en Punto Culichi, solo que esa confianza no se está capturando en ningún lado.</p>
     </div>
     <div class="opp-proof reveal d2">
-      <div class="eyebrow">Lo que ya tienes vs. lo que falta capturar</div>
+      <div class="eyebrow">📊 Lo que ya tienes vs. lo que falta capturar</div>
       <div class="bar-row">
         <div class="bar-label"><span>Confianza de clientes existentes</span><span>Alta</span></div>
         <div class="bar-track"><div class="bar-fill" data-w="88" style="width:0"></div></div>
@@ -403,7 +479,7 @@
 <!-- ============ BENCHMARK DE COMPETENCIA ============ -->
 <section class="bench">
   <div class="sec-head reveal">
-    <div class="eyebrow">Lucía, esto es lo que están haciendo los que ya juegan fuerte</div>
+    <div class="eyebrow">👥 Lucía, esto es lo que están haciendo los que ya juegan fuerte</div>
     <h2>Dos negocios de mariscos que sí resolvieron lo que a ti te falta</h2>
   </div>
   <div class="bench-grid">
@@ -428,7 +504,7 @@
   </div>
   <div class="bench-ads reveal d3">
     <div class="bench-ads-text">
-      <h3>Y esto es lo que están pagando por publicidad</h3>
+      <h3>💰 Y esto es lo que están pagando por publicidad</h3>
       <p>La Biblioteca de Anuncios de Meta muestra en tiempo real qué negocios de mariscos están corriendo campañas activas ahora mismo — el anuncio, hace cuánto corre, y en qué formato. Es la forma más directa de ver qué está funcionando en la categoría antes de invertir un solo peso.</p>
     </div>
     <a class="bench-link light" href="https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&is_targeted_country=false&media_type=all&q=%22Mariscos%22&search_type=keyword_exact_phrase&sort_data%5Bdirection%5D=desc&sort_data%5Bmode%5D=total_impressions" target="_blank" rel="noopener">Ver anuncios activos de "Mariscos" →</a>
@@ -438,20 +514,20 @@
 <!-- ============ APORTE DE VALOR REAL ============ -->
 <section class="gift">
   <div class="sec-head reveal">
-    <div class="eyebrow">Lucía, ya empecé a trabajar en tu caso</div>
+    <div class="eyebrow">✅ Lucía, ya empecé a trabajar en tu caso</div>
     <h2>Esto es lo que haría en tus primeros 30 días. Te lo doy sin compromiso.</h2>
   </div>
   <div class="gift-box reveal">
     <div class="kicker">Aporte 1 — Contenido imperfecto, no producido</div>
-    <h3>Empieza a grabar hoy, con el celular, sin guion</h3>
+    <h3>🎥 Empieza a grabar hoy, con el celular, sin guion</h3>
     <p style="color:var(--ink-soft);line-height:1.7;margin-top:10px;">No necesitas un video pulido para vender — necesitas que la gente vea el proceso real: el camarón entrando a la parrilla, la michelada armándose, el cliente que regresa por sexto año. Eso genera más confianza que cualquier gráfico de promoción, y lo puedes grabar tú misma esta semana.</p>
 
     <div class="kicker" style="margin-top:34px;">Aporte 2 — Alguien que sostenga el ritmo</div>
-    <h3>Consigue quien suba contenido aunque tú no tengas tiempo</h3>
+    <h3>🙋 Consigue quien suba contenido aunque tú no tengas tiempo</h3>
     <p style="color:var(--ink-soft);line-height:1.7;">Cinco reels en diez meses no es falta de producto, es falta de alguien encargado de publicar con constancia. No tiene que ser una agencia cara — necesitas una persona o un sistema que mantenga el ritmo aunque tú estés en cocina.</p>
 
     <div class="kicker" style="margin-top:34px;">Aporte 3 — Un motivo real para volver</div>
-    <h3>Arranca un programa de fidelización simple</h3>
+    <h3>🎁 Arranca un programa de fidelización simple</h3>
     <p style="color:var(--ink-soft);line-height:1.7;">Ya tienes clientes de seis años — eso es oro que no estás capitalizando. Un sistema simple ("la décima consumición va por la casa", por ejemplo) convierte esa lealtad silenciosa en algo que puedes medir, repetir y usar como prueba social real.</p>
   </div>
 </section>
@@ -459,7 +535,7 @@
 <!-- ============ ACTIVO / ROADMAP ============ -->
 <section class="asset">
   <div class="sec-head reveal">
-    <div class="eyebrow">No te ofrezco publicidad. Te propongo un sistema.</div>
+    <div class="eyebrow">🧱 No te ofrezco publicidad. Te propongo un sistema.</div>
     <h2>Cimientos primero, tracción después — Programa Pymes.</h2>
   </div>
   <p class="asset-lead reveal d1">Tienes un producto con identidad real y clientes que llevan años volviendo. Ese talento está atrapado en una operación que depende 100% del boca en boca. <strong>Eso se resuelve construyendo primero el cimiento — tus redes sociales bien puestas — y a la par, inyectando pauta digital para empezar a generar reservas mientras ese cimiento se termina de asentar.</strong> Yo trabajo detrás de escena — Punto Culichi sigue siendo la cara del negocio, yo construyo lo que lo sostiene.</p>
@@ -467,17 +543,17 @@
     <div class="tl-track">
       <div class="tl-item reveal d1">
         <div class="tl-month">Mes 1 — Cimientos</div>
-        <h3>Redes sociales bien puestas, ficha de Google optimizada</h3>
+        <h3>📱 Redes sociales bien puestas, ficha de Google optimizada</h3>
         <p>Perfil, bio y ficha de Google Maps trabajados para que quien busca "mariscos cerca de mí" te encuentre a ti primero. WhatsApp deja de vivir escondido dentro de una imagen y se convierte en un link con catálogo.</p>
       </div>
       <div class="tl-item reveal d2">
         <div class="tl-month">Mes 1-2 — Pauta en paralelo</div>
-        <h3>Publicidad digital para generar reservas mientras se asienta el cimiento</h3>
+        <h3>🚀 Publicidad digital para generar reservas mientras se asienta el cimiento</h3>
         <p>No esperamos a que las redes maduren solas: metemos pauta segmentada para que el flujo de pedidos empiece a moverse desde las primeras semanas, no meses después.</p>
       </div>
       <div class="tl-item reveal d3">
         <div class="tl-month">Después de la llamada — Sistema completo</div>
-        <h3>Sitio web, Linktree y agente de IA</h3>
+        <h3>🤖 Sitio web, Linktree y agente de IA</h3>
         <p>Una vez que los cimientos y la pauta están funcionando, se suma el sistema completo de tracción de ventas: sitio web propio, Linktree centralizado y un agente de IA que atiende y filtra pedidos aunque tú no estés viendo el teléfono. Esto se platica a detalle en la llamada de 30 minutos.</p>
       </div>
     </div>
@@ -513,7 +589,7 @@
 <!-- ============ QUIEN SOY ============ -->
 <section class="who">
   <div class="sec-head reveal">
-    <div class="eyebrow">Quién está detrás de esto</div>
+    <div class="eyebrow">👋 Quién está detrás de esto</div>
     <h2>No trabajo con muchos negocios a la vez. Trabajo a fondo con pocos.</h2>
   </div>
   <div class="who-flex reveal">
@@ -529,7 +605,7 @@
 
 <!-- ============ CTA ============ -->
 <section class="cta">
-  <div class="eyebrow reveal" style="color:var(--gold);justify-content:center;display:flex;">Siguiente paso</div>
+  <div class="eyebrow reveal" style="color:var(--gold);justify-content:center;display:flex;">💬 Siguiente paso</div>
   <h2 class="reveal d1">Lucía, hablemos 30 minutos de tu caso, sin compromiso.</h2>
   <p class="reveal d2">No es una llamada de venta. Es una llamada de diagnóstico — vemos juntos por dónde empezar y si tiene sentido trabajar como socios.</p>
   <a class="wa-btn reveal d3" href="https://wa.me/522205717032?text=Hola%20Alex%2C%20vi%20la%20presentaci%C3%B3n%20de%20Punto%20Culichi%20y%20me%20interesa%20explorar%20c%C3%B3mo%20podr%C3%ADa%20funcionar%20esto%20para%20mi%20negocio" target="_blank" rel="noopener">
